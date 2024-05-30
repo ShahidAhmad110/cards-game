@@ -23,12 +23,14 @@ public class Main {
 		totalCards.put(Constants.CARDS_K, 4);
 		totalCards.put(Constants.CARDS_Q, 4);
 		
+		// add cards to array list
 		ArrayList<String> cardsArrayListHistory = new ArrayList<String>();
 		for(String key: totalCards.keySet()) {
 			cardsArrayListHistory.add(key);
 		}
 		
 		
+		// random numbers for ground cards
 		Random random =  new Random();
 		int groundRandomNumber1 = random.nextInt(3);
 		int groundRandomNumber2 = random.nextInt(4) + 5;
@@ -52,6 +54,7 @@ public class Main {
 		System.out.println("Random Key 4: " + randomKey4);
 		System.out.println("________________________________________________");
 		
+		// add random numbers to ground cards hashmap
 		HashMap<String, Integer> groundCards = new HashMap<String, Integer>();
 		groundCards.put(randomKey1, 1);
 		totalCards.put(randomKey1, 3);  // totalCards.get(randomKey1) - 1
@@ -67,6 +70,8 @@ public class Main {
 		System.out.println("Grounds Cards: " + groundCards);
 		System.out.println("Total Cards: " + totalCards);
 		
+		
+		// user1 hash map
 		HashMap<String, Integer> user1TotalCards = new HashMap<String, Integer>();
 		int user1RandomNumber1 = random.nextInt(12);
 		int user1RandomNumber2 = random.nextInt(12);
@@ -84,6 +89,8 @@ public class Main {
 		System.out.println("User1 Random Key 3: " + user1RandomKey3);
 		System.out.println("User1 Random Key 4: " + user1RandomKey4);
 		System.out.println("__________________________________________________________");
+		
+		// add cards to user1 hash map and subtract from total cards
 		user1TotalCards.put(user1RandomKey1, 1);
 		totalCards.put(user1RandomKey1, totalCards.get(user1RandomKey1) - 1);
 		
@@ -99,8 +106,15 @@ public class Main {
 		System.out.println("User1 Cards: " + user1TotalCards);
 		System.out.println("Total Cards: " + totalCards);
 
+		
+		// user2
 		HashMap<String, Integer> user2Cards = new HashMap<String, Integer>();
+		
+		
+		// user3
 		HashMap<String, Integer> user3Cards = new HashMap<String, Integer>();
+		
+		//user3
 		HashMap<String, Integer> user4Cards = new HashMap<String, Integer>();
 
 
