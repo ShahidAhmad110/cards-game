@@ -179,6 +179,7 @@ public class Main {
         System.out.println("User 4 Random Key 3: " + user4RandomKey3);
         System.out.println("User 4 Random Key 4: " + user4RandomKey4);
         System.out.println("_________________________________________________");
+        System.out.println("******************************8888888888888888888888888888888");
 
         user4totaCard.put(user4RandomKey1,1);
         totalCard.put(user4RandomKey1,totalCard.get(user4RandomKey1) - 1);
