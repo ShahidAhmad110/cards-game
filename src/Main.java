@@ -89,6 +89,7 @@ public class Main {
 		System.out.println("User1 Random Key 3: " + user1RandomKey3);
 		System.out.println("User1 Random Key 4: " + user1RandomKey4);
 		System.out.println("__________________________________________________________");
+		System.out.println("*************************************************************");
 		
 		// add cards to user1 hash map and subtract from total cards
 		user1TotalCards.put(user1RandomKey1, 1);
