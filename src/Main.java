@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.Queue;
 import java.util.Random;
+import java.util.Stack;
 
 public class Main {
     public static void main(String[] args) {
@@ -20,23 +22,23 @@ public class Main {
         totalCARDS.put(Constants.CARDS_J , 4);
         totalCARDS.put(Constants.CARDS_Q , 4);
 
-        ArrayList<String>CARDSArrayList = new ArrayList<>();
+        ArrayList<String> allCardHistoryArrayList = new ArrayList<>();
         for (String key: totalCARDS.keySet() ){
-            CARDSArrayList.add(key);
+            allCardHistoryArrayList.add(key);
         }
 
         Random random = new Random();
 
-        HashMap<String , Integer>grondHashMap = new HashMap<>();
+        HashMap<String , Integer>groundCardsHashMap = new HashMap<>();
         int randomNumber1 = random.nextInt(3);
         int randomNumber2 = random.nextInt(4) + 5;
-        int randomNumber3 = random.nextInt(6) + 9;
+        int randomNumber3 = random.nextInt(6) + 3;
         int randomNumber4 = random.nextInt(10) + 2;
 
-        String randomKey1 = CARDSArrayList.get(randomNumber1);
-        String randomKey2 = CARDSArrayList.get(randomNumber2);
-        String randomKey3 = CARDSArrayList.get(randomNumber3);
-        String randomKey4 = CARDSArrayList.get(randomNumber4);
+        String randomKey1 = allCardHistoryArrayList.get(randomNumber1);
+        String randomKey2 = allCardHistoryArrayList.get(randomNumber2);
+        String randomKey3 = allCardHistoryArrayList.get(randomNumber3);
+        String randomKey4 = allCardHistoryArrayList.get(randomNumber4);
 
         System.out.println("***************** Ground CARDS *******************");
         System.out.println("Ground Key 1: " + randomKey1);
@@ -46,19 +48,19 @@ public class Main {
         System.out.println("__________________________________________________");
 
 
-        grondHashMap.put(randomKey1,1);
+        groundCardsHashMap.put(randomKey1,1);
         totalCARDS.put(randomKey1,totalCARDS.get(randomKey1) - 1);
 
-        grondHashMap.put(randomKey2,1);
+        groundCardsHashMap.put(randomKey2,1);
         totalCARDS.put(randomKey2,totalCARDS.get(randomKey2) - 1);
 
-        grondHashMap.put(randomKey3,1);
+        groundCardsHashMap.put(randomKey3,1);
         totalCARDS.put(randomKey3,totalCARDS.get(randomKey3) - 1);
 
-        grondHashMap.put(randomKey4,1);
+        groundCardsHashMap.put(randomKey4,1);
         totalCARDS.put(randomKey4,totalCARDS.get(randomKey4) - 1);
 
-        System.out.println("Ground CARDS " + grondHashMap);
+        System.out.println("Ground CARDS " + groundCardsHashMap);
         System.out.println("Total CARDS " + totalCARDS);
 
 
@@ -68,10 +70,10 @@ public class Main {
         int user1RandomNumber3 = random.nextInt(12);
         int user1RandomNumber4 = random.nextInt(12);
 
-        String user1RandomKey1 = CARDSArrayList.get(user1RandomNumber1);
-        String user1RandomKey2 = CARDSArrayList.get(user1RandomNumber2);
-        String user1RandomKey3 = CARDSArrayList.get(user1RandomNumber3);
-        String user1RandomKey4 = CARDSArrayList.get(user1RandomNumber4);
+        String user1RandomKey1 = allCardHistoryArrayList.get(user1RandomNumber1);
+        String user1RandomKey2 = allCardHistoryArrayList.get(user1RandomNumber2);
+        String user1RandomKey3 = allCardHistoryArrayList.get(user1RandomNumber3);
+        String user1RandomKey4 = allCardHistoryArrayList.get(user1RandomNumber4);
 
         System.out.println("****************** User 1 CARDS *******************");
         System.out.println("User 1 Random Key 1: " + user1RandomKey1);
@@ -101,10 +103,10 @@ public class Main {
         int user2RandomNumber3 = random.nextInt(12);
         int user2RandomNumber4 = random.nextInt(12);
 
-        String user2RandomKey1 = CARDSArrayList.get(user2RandomNumber1);
-        String user2RandomKey2 = CARDSArrayList.get(user2RandomNumber2);
-        String user2RandomKey3 = CARDSArrayList.get(user2RandomNumber3);
-        String user2RandomKey4 = CARDSArrayList.get(user2RandomNumber4);
+        String user2RandomKey1 = allCardHistoryArrayList.get(user2RandomNumber1);
+        String user2RandomKey2 = allCardHistoryArrayList.get(user2RandomNumber2);
+        String user2RandomKey3 = allCardHistoryArrayList.get(user2RandomNumber3);
+        String user2RandomKey4 = allCardHistoryArrayList.get(user2RandomNumber4);
 
         System.out.println("**************** User 2 CARDS ***************");
         System.out.println("User 2 Random Key 1: " + user2RandomKey1);
@@ -134,10 +136,10 @@ public class Main {
         int user3RandomNumber3 = random.nextInt(12);
         int user3RandomNumber4 = random.nextInt(12);
 
-        String user3RandomKey1 = CARDSArrayList.get(user3RandomNumber1);
-        String user3RandomKey2 = CARDSArrayList.get(user3RandomNumber2);
-        String user3RandomKey3 = CARDSArrayList.get(user3RandomNumber3);
-        String user3RandomKey4 = CARDSArrayList.get(user3RandomNumber4);
+        String user3RandomKey1 = allCardHistoryArrayList.get(user3RandomNumber1);
+        String user3RandomKey2 = allCardHistoryArrayList.get(user3RandomNumber2);
+        String user3RandomKey3 = allCardHistoryArrayList.get(user3RandomNumber3);
+        String user3RandomKey4 = allCardHistoryArrayList.get(user3RandomNumber4);
 
         System.out.println("*************** User 3 CARDS *****************");
         System.out.println("User 3 Random Key 1: " + user3RandomKey1);
@@ -168,10 +170,10 @@ public class Main {
         int user4RandomNumber3 = random.nextInt(12);
         int user4RandomNumber4 = random.nextInt(12);
 
-        String user4RandomKey1 = CARDSArrayList.get(user4RandomNumber1);
-        String user4RandomKey2 = CARDSArrayList.get(user4RandomNumber2);
-        String user4RandomKey3 = CARDSArrayList.get(user4RandomNumber3);
-        String user4RandomKey4 = CARDSArrayList.get(user4RandomNumber4);
+        String user4RandomKey1 = allCardHistoryArrayList.get(user4RandomNumber1);
+        String user4RandomKey2 = allCardHistoryArrayList.get(user4RandomNumber2);
+        String user4RandomKey3 = allCardHistoryArrayList.get(user4RandomNumber3);
+        String user4RandomKey4 = allCardHistoryArrayList.get(user4RandomNumber4);
 
         System.out.println("*************** User 4 CARDS ********************");
         System.out.println("User 4 Random Key 1: " + user4RandomKey1);
@@ -194,6 +196,58 @@ public class Main {
 
         System.out.println("User 4 CARDS " + user4totaCARDS);
         System.out.println("Total CARDS " + totalCARDS);
+        
+        ArrayList<HashMap<String, Integer>> allUsersHashMaps = new ArrayList<HashMap<String,Integer>>();
+        allUsersHashMaps.add(user1totalCARDS);
+        allUsersHashMaps.add(user2totalCARDS);
+        allUsersHashMaps.add(user3totalCARDS);
+        allUsersHashMaps.add(user4totaCARDS);
+        
+        System.out.println("_________________________Users Started Playing____________________________");
+        Stack<HashMap<String, Integer>> user1AndUser3BundlesCards = new Stack();
+        Stack<HashMap<String, Integer>> user2AndUser4BundlesCards = new Stack();
+        
+        int currentUserTurn = 1;
+        for (HashMap<String, Integer> userCardHashMap : allUsersHashMaps) {
+        	System.out.println("User " + currentUserTurn + " is playing...");
+        	System.out.println("User's Cards: " + userCardHashMap);
+        	System.out.println("Ground's Cards: " + groundCardsHashMap);
+        	
+        	//get card for user from  cards bundle
+        	int randomCardFromBundle = new Random().nextInt(12);
+        	String randomCardKey = allCardHistoryArrayList.get(randomCardFromBundle);
+        	System.out.println("Random Key and Value " + randomCardKey + ",  " + randomCardFromBundle);
+
+        	if(userCardHashMap.get(randomCardKey) != null) {
+        		userCardHashMap.put(randomCardKey, userCardHashMap.get(randomCardKey) + 1);
+        	}else {
+        		userCardHashMap.put(randomCardKey, 1);
+        	}
+        	System.out.println("User " + currentUserTurn + " Updated Cards: " + groundCardsHashMap);
+        	
+        	
+        	for(String userCardName: userCardHashMap.keySet()) {
+        		
+        		if(groundCardsHashMap.get(userCardName) != null) {
+        			System.out.println(userCardName + " Matched ...");
+        			
+        			HashMap<String, Integer> hashMapToBeAddedToUsersBundle =  new HashMap<String, Integer>();
+        			hashMapToBeAddedToUsersBundle.put(userCardName, 2);
+        			
+        			if(currentUserTurn == 1 || currentUserTurn == 3) {
+        				user1AndUser3BundlesCards.push(hashMapToBeAddedToUsersBundle);
+        			}else {
+        				user2AndUser4BundlesCards.push(hashMapToBeAddedToUsersBundle);
+        			}
+        		}
+        	}
+        	
+        	System.out.println("******************************");
+        	System.out.println("User 1 and User 3 Bundle: " + user1AndUser3BundlesCards);
+        	System.out.println("User 2 and User 4 Bundle: " + user2AndUser4BundlesCards);
+        	currentUserTurn++;
+        	System.out.println("--------------------------------------------------");
+		}
 
     }
 }
