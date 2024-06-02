@@ -64,11 +64,12 @@ public class Main {
         System.out.println("Total CARDS " + totalCARDS);
 
 
+        // Giving Cards For User 1        
         HashMap<String,Integer>user1totalCARDS = new HashMap<>();
-        int user1RandomNumber1 = random.nextInt(12);
-        int user1RandomNumber2 = random.nextInt(12);
-        int user1RandomNumber3 = random.nextInt(12);
-        int user1RandomNumber4 = random.nextInt(12);
+        int user1RandomNumber1 = random.nextInt( allCardHistoryArrayList.size());
+        int user1RandomNumber2 = random.nextInt(allCardHistoryArrayList.size());
+        int user1RandomNumber3 = random.nextInt(allCardHistoryArrayList.size());
+        int user1RandomNumber4 = random.nextInt(allCardHistoryArrayList.size());
 
         String user1RandomKey1 = allCardHistoryArrayList.get(user1RandomNumber1);
         String user1RandomKey2 = allCardHistoryArrayList.get(user1RandomNumber2);
@@ -84,24 +85,29 @@ public class Main {
 
         user1totalCARDS.put(user1RandomKey1,1);
         totalCARDS.put(user1RandomKey1,totalCARDS.get(user1RandomKey1) - 1);
+        deleteCardFromHistoryArrayList(totalCARDS, user1RandomKey1, allCardHistoryArrayList);
 
         user1totalCARDS.put(user1RandomKey2,1);
         totalCARDS.put(user1RandomKey2,totalCARDS.get(user1RandomKey2) - 1);
+        deleteCardFromHistoryArrayList(totalCARDS, user1RandomKey2, allCardHistoryArrayList);
 
         user1totalCARDS.put(user1RandomKey3,1);
         totalCARDS.put(user1RandomKey3,totalCARDS.get(user1RandomKey3) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user1RandomKey3, allCardHistoryArrayList);
+        
         user1totalCARDS.put(user1RandomKey4,1);
         totalCARDS.put(user1RandomKey4,totalCARDS.get(user1RandomKey4) - 1);
+        deleteCardFromHistoryArrayList(totalCARDS, user1RandomKey4, allCardHistoryArrayList);
 
         System.out.println("User 1 CARDS: " + user1totalCARDS);
         System.out.println("Total CARDS " + totalCARDS);
 
+        // Giving Cards For User 2 
         HashMap<String,Integer> user2totalCARDS = new HashMap<>();
-        int user2RandomNumber1 = random.nextInt(12);
-        int user2RandomNumber2 = random.nextInt(12);
-        int user2RandomNumber3 = random.nextInt(12);
-        int user2RandomNumber4 = random.nextInt(12);
+        int user2RandomNumber1 = random.nextInt(allCardHistoryArrayList.size());
+        int user2RandomNumber2 = random.nextInt(allCardHistoryArrayList.size());
+        int user2RandomNumber3 = random.nextInt(allCardHistoryArrayList.size());
+        int user2RandomNumber4 = random.nextInt(allCardHistoryArrayList.size());
 
         String user2RandomKey1 = allCardHistoryArrayList.get(user2RandomNumber1);
         String user2RandomKey2 = allCardHistoryArrayList.get(user2RandomNumber2);
@@ -117,24 +123,29 @@ public class Main {
 
         user2totalCARDS.put(user2RandomKey1,1);
         totalCARDS.put(user2RandomKey1,totalCARDS.get(user2RandomKey1) - 1);
+        deleteCardFromHistoryArrayList(totalCARDS, user2RandomKey1, allCardHistoryArrayList);
 
         user2totalCARDS.put(user2RandomKey2,1);
         totalCARDS.put(user2RandomKey2,totalCARDS.get(user2RandomKey2) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user2RandomKey2, allCardHistoryArrayList);
+        
         user2totalCARDS.put(user2RandomKey3,1);
         totalCARDS.put(user2RandomKey3,totalCARDS.get(user2RandomKey3) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user2RandomKey3, allCardHistoryArrayList);
+        
         user2totalCARDS.put(user2RandomKey4,1);
         totalCARDS.put(user2RandomKey4,totalCARDS.get(user2RandomKey4) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user2RandomKey4, allCardHistoryArrayList);
+        
         System.out.println("User 2 CARDS " + user2totalCARDS);
         System.out.println("Total CARDS " + totalCARDS);
 
+        // Giving Cards For User 3 
         HashMap<String,Integer> user3totalCARDS = new HashMap<>();
-        int user3RandomNumber1 = random.nextInt(12);
-        int user3RandomNumber2 = random.nextInt(12);
-        int user3RandomNumber3 = random.nextInt(12);
-        int user3RandomNumber4 = random.nextInt(12);
+        int user3RandomNumber1 = random.nextInt(allCardHistoryArrayList.size());
+        int user3RandomNumber2 = random.nextInt(allCardHistoryArrayList.size());
+        int user3RandomNumber3 = random.nextInt(allCardHistoryArrayList.size());
+        int user3RandomNumber4 = random.nextInt(allCardHistoryArrayList.size());
 
         String user3RandomKey1 = allCardHistoryArrayList.get(user3RandomNumber1);
         String user3RandomKey2 = allCardHistoryArrayList.get(user3RandomNumber2);
@@ -150,25 +161,29 @@ public class Main {
 
         user3totalCARDS.put(user3RandomKey1,1);
         totalCARDS.put(user3RandomKey1,totalCARDS.get(user1RandomKey1) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user3RandomKey1, allCardHistoryArrayList);
+        
         user3totalCARDS.put(user3RandomKey2,1);
         totalCARDS.put(user3RandomKey2,totalCARDS.get(user1RandomKey2) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user3RandomKey2, allCardHistoryArrayList);
+        
         user3totalCARDS.put(user3RandomKey3,1);
         totalCARDS.put(user3RandomKey3,totalCARDS.get(user1RandomKey3) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user3RandomKey3, allCardHistoryArrayList);
+        
         user3totalCARDS.put(user3RandomKey4,1);
         totalCARDS.put(user3RandomKey4,totalCARDS.get(user1RandomKey4) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user3RandomKey4, allCardHistoryArrayList);
+        
         System.out.println("User 3 CARDS " + user3totalCARDS);
         System.out.println("Total CARDS " + totalCARDS);
 
+        // Giving Cards For User 4 
         HashMap<String , Integer > user4totaCARDS = new HashMap<>();
-
-        int user4RandomNumber1 = random.nextInt(12);
-        int user4RandomNumber2 = random.nextInt(12);
-        int user4RandomNumber3 = random.nextInt(12);
-        int user4RandomNumber4 = random.nextInt(12);
+        int user4RandomNumber1 = random.nextInt(allCardHistoryArrayList.size());
+        int user4RandomNumber2 = random.nextInt(allCardHistoryArrayList.size());
+        int user4RandomNumber3 = random.nextInt(allCardHistoryArrayList.size());
+        int user4RandomNumber4 = random.nextInt(allCardHistoryArrayList.size());
 
         String user4RandomKey1 = allCardHistoryArrayList.get(user4RandomNumber1);
         String user4RandomKey2 = allCardHistoryArrayList.get(user4RandomNumber2);
@@ -184,16 +199,20 @@ public class Main {
 
         user4totaCARDS.put(user4RandomKey1,1);
         totalCARDS.put(user4RandomKey1,totalCARDS.get(user4RandomKey1) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user4RandomKey1, allCardHistoryArrayList);
+        
         user4totaCARDS.put(user4RandomKey2,1);
         totalCARDS.put(user4RandomKey2,totalCARDS.get(user4RandomKey2) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user4RandomKey2, allCardHistoryArrayList);
+        
         user4totaCARDS.put(user4RandomKey3,1);
         totalCARDS.put(user4RandomKey3,totalCARDS.get(user4RandomKey3) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user4RandomKey3, allCardHistoryArrayList);
+        
         user4totaCARDS.put(user4RandomKey4,1);
         totalCARDS.put(user4RandomKey4,totalCARDS.get(user4RandomKey4) - 1);
-
+        deleteCardFromHistoryArrayList(totalCARDS, user4RandomKey4, allCardHistoryArrayList);
+        
         System.out.println("User 4 CARDS " + user4totaCARDS);
         System.out.println("Total CARDS " + totalCARDS);
         
@@ -204,6 +223,8 @@ public class Main {
         allUsersHashMaps.add(user4totaCARDS);
         
         System.out.println("_________________________Users Started Playing____________________________");
+
+        
         Stack<HashMap<String, Integer>> user1AndUser3BundlesCards = new Stack();
         Stack<HashMap<String, Integer>> user2AndUser4BundlesCards = new Stack();
         
@@ -212,27 +233,34 @@ public class Main {
         	System.out.println("User " + currentUserTurn + " is playing...");
         	System.out.println("User's Cards: " + userCardHashMap);
         	System.out.println("Ground's Cards: " + groundCardsHashMap);
+
         	
         	//get card for user from  cards bundle
-        	int randomCardFromBundle = new Random().nextInt(12);
+        	int randomCardFromBundle = new Random().nextInt(allCardHistoryArrayList.size());
         	String randomCardKey = allCardHistoryArrayList.get(randomCardFromBundle);
-        	System.out.println("Random Key and Value " + randomCardKey + ",  " + randomCardFromBundle);
+        	deleteCardFromHistoryArrayList(totalCARDS, randomCardKey, allCardHistoryArrayList);
+        	
 
         	if(userCardHashMap.get(randomCardKey) != null) {
         		userCardHashMap.put(randomCardKey, userCardHashMap.get(randomCardKey) + 1);
         	}else {
         		userCardHashMap.put(randomCardKey, 1);
         	}
-        	System.out.println("User " + currentUserTurn + " Updated Cards: " + groundCardsHashMap);
+        	System.out.println("User " + currentUserTurn + " Updated Cards: " + userCardHashMap);
         	
         	
         	for(String userCardName: userCardHashMap.keySet()) {
-        		
+//        		if(totalCARDS.get(userCardName) == 0) {
+//    				return;
+//    			}
         		if(groundCardsHashMap.get(userCardName) != null) {
         			System.out.println(userCardName + " Matched ...");
         			
         			HashMap<String, Integer> hashMapToBeAddedToUsersBundle =  new HashMap<String, Integer>();
         			hashMapToBeAddedToUsersBundle.put(userCardName, 2);
+        		
+        			totalCARDS.put(userCardName, totalCARDS.get(userCardName) - 1);
+        			deleteCardFromHistoryArrayList(totalCARDS, userCardName, allCardHistoryArrayList);
         			
         			if(currentUserTurn == 1 || currentUserTurn == 3) {
         				user1AndUser3BundlesCards.push(hashMapToBeAddedToUsersBundle);
@@ -247,7 +275,17 @@ public class Main {
         	System.out.println("User 2 and User 4 Bundle: " + user2AndUser4BundlesCards);
         	currentUserTurn++;
         	System.out.println("--------------------------------------------------");
+            System.out.println("All Cards History Arraylist: " + allCardHistoryArrayList);
+            System.out.println("All Cards HashMap: " + totalCARDS);
+            System.out.println("--------------------------------------------------");
+            System.out.println("_______________________________________________________");
 		}
 
+    }
+    
+    static void deleteCardFromHistoryArrayList(HashMap<String, Integer> totalCARDS, String cardName, ArrayList<String> allCardHistoryArrayList) {
+        if(totalCARDS.get(cardName) == 0) {
+        	allCardHistoryArrayList.remove(cardName);
+        }
     }
 }
